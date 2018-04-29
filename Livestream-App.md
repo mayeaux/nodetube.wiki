@@ -1,0 +1,16 @@
+Livestreaming functionality interfaces with nginx-rtmp 
+
+`$ export LIVESTREAM_APP=true`
+
+
+Install nginx-rtmp (have to reinstall nginx from scratch):
+
+production (uploads1) = `/usr/local/nginx/conf`
+
+local (mac) = `/usr/local/etc/nginx`
+
+
+
+Streaming:
+
+`$ ffmpeg -re -i owen.mp4 -c copy -f flv rtmp://127.0.0.1:1935/live/anthony?key=1234uploadToken`
