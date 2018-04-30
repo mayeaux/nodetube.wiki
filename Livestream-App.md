@@ -14,3 +14,5 @@ local (mac) = `/usr/local/etc/nginx`
 Streaming:
 
 `$ ffmpeg -re -i owen.mp4 -c copy -f flv rtmp://127.0.0.1:1935/live/anthony?key=1234uploadToken`
+
+Developing locally you may have to accept the local certificate to use websockets, which you can access via `https://localhost:8080/`
