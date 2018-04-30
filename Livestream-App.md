@@ -9,6 +9,7 @@ production (uploads1) = `/usr/local/nginx/conf`
 
 local (mac) = `/usr/local/etc/nginx`
 
+restarting nginx: `/usr/local/etc/nginx -s stop`
 
 
 Streaming:
