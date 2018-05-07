@@ -8,4 +8,4 @@ The mongo logs can be found at `/usr/local/var/log/mongodb/`
 
 The mongo binaries are here: `/usr/local/Cellar/mongodb/[version]/bin`
 
-To start mongod with a specific config file: `mongod --config /etc/mongod.conf`
+To start mongod with a specific config file: `mongod --config /usr/local/etc/mongod.conf`
