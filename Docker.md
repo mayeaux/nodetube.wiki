@@ -17,3 +17,5 @@ Then:
 `$ docker-compose up`
 
 Then you should be able to connect to the app via: `http://192.168.99.100:49160/`
+
+You can connect to MongoDB at `http://192.168.99.100:49160/`
