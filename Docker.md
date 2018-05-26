@@ -10,8 +10,6 @@ OS-X installation via Homebrew:
 
 Then: 
 
-`$ docker run .`
-
 `$ eval "$(docker-machine env default)"`
 
 `$ docker-compose build`
