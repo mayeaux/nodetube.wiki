@@ -1,3 +1,5 @@
+These are the instructions to install the prerequisite software to run NodeTube on OS X:
+
 ```
 brew install mongodb
 
