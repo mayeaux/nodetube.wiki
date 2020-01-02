@@ -1,4 +1,11 @@
-You can boot NodeTube via Docker with the following:
+Docker
+------
+
+The project has an experimental [Docker](https://www.docker.com/what-docker) setup, using [Docker Compose](https://docs.docker.com/compose/overview/).  It is entirely optional, so if you don't want to use Docker, feel free to ignore it.
+
+If you have Docker installed, there's a non-zero chance that running `docker-compose up` is all you need to do to build and start 3 docker containers (one each for the app itself, Redis, and MongoDB). From there, you should be able to connect to http://localhost:49160 and see the app running.
+
+### Docker Installation Instructions
 
 OS-X installation via Homebrew:
 
