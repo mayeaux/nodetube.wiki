@@ -14,6 +14,20 @@ To stream to that endpoint you can use an app such as OBS, or you can easily run
 
 For this to work properly you will need to replace YOURUSERNAME with the username of the user you will be streaming with, and replace YOURLIVESTREAMKEY with your livestream key. This full url will be available to you on the livestreaming page available at `http://localhost:3000/account/livestreaming`. However, this user will need to be a `plus` user (aka have the `plan` value for the given user equal to `plus` (as opposed to `free). The first user you will create will be an admin and have a plan of `plus` allowing access to livestreaming.
 
+Also, before you boot the app you will want to run the app as a LIVESTREAM_APP to ensure that the livestream routes are available. You should want the following settings:
+
+```
+# determine which routes you want activated:
+# has all web app routes, allows users to interact with file hosting
+FRONTEND=false
+
+# whether you want to run the app specifically to receive uploads and serve files
+FILE_HOST=false
+
+# whether to run authentication routes and fileserving for livestreaming
+LIVESTREAM_APP=true
+```
+
 
 
 
