@@ -11,6 +11,8 @@ local (mac) = `/usr/local/etc/nginx`
 
 restarting nginx: `/usr/local/etc/nginx -s stop`
 
+starting nginx on OS X : `sudo nginx`
+
 
 Streaming:
 
