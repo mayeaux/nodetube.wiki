@@ -8,7 +8,19 @@ First, install nginx-rtmp. You can navigate to docs/nginx-livestream-local.conf 
 
 From this point, assuming you have installed `nginx-rtmp` properly and setup your configuration file, when you boot nginx you will have the capacity to livestream to the port specified on line 122 (port 1935). While you livestream to this endpoint nginx will handle the stream and save it as 10 second .hls clips, which the frontend will use. It will also save the stream as a recording when it is completed, which will we examine at a later point.
 
- 
+To stream to that endpoint you can use an app such as OBS, or you can easily run an ffmpeg command to stream a video.
+
+`ffmpeg -re -i video.mp4 -c copy -f flv rtmp://127.0.0.1:1935/live/YOURUSERNAME?key=YOURLIVESTREAMKEY`
+
+For this to work properly you will need to replace YOURUSERNAME with the username of the user you will be streaming with, and replace YOURLIVESTREAMKEY with your livestream key. This full url will be available to you on the livestreaming page available at `http://localhost:3000/account/livestreaming`. However, this user will need to be a `plus` user (aka have the `plan` value for the given user equal to `plus` (as opposed to `free). The first user you will create will be an admin and have a plan of `plus` allowing access to livestreaming.
+
+
+
+
+
+
+
+
 
 
 
