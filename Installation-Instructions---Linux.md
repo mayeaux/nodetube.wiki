@@ -11,6 +11,7 @@ sudo apt-get update
 sudo apt-get upgrade
 
 git clone git@github.com:mayeaux/nodetube.git
+cd nodetube
 npm install
 ```
 finally install [MongoDB](https://www.mongodb.org/downloads) and start it's service
