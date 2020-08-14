@@ -13,3 +13,11 @@ sudo apt-get upgrade
 git clone git@github.com:mayeaux/nodetube.git
 npm install
 ```
+finally install [MongoDB](https://www.mongodb.org/downloads) and start it's service
+```
+# Now you can start your app
+npm start
+
+#If you're developing locally, you can boot the app with nodemon with:
+npm run dev
+```
