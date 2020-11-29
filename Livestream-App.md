@@ -7,6 +7,10 @@ Install nginx-rtmp (have to reinstall nginx from scratch):
 
 production (uploads1) = `/usr/local/nginx/conf`
 
+in that case your binary will be at `/usr/local/nginx/sbin/nginx`
+
+
+
 local (mac) = `/usr/local/etc/nginx`
 
 restarting nginx: `/usr/local/etc/nginx -s stop`
